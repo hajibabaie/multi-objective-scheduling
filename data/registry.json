@@ -1,0 +1,2518 @@
+{
+ "raw/pfsp/taillard/ta001.txt": {
+  "sha256": "cc6a710b933dbd337a7756ef75758abb05763626fe636a4466e558f3400a6b3c",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta001",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta002.txt": {
+  "sha256": "176f47cd6377b96d343246fdbe2821649fd68395a24ee1aad6c95f0547cd5eb5",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta002",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta003.txt": {
+  "sha256": "b2803b6aaf276ee3689ca32230b65f2e835e056b429516ef9a5fab71353394c4",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta003",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta004.txt": {
+  "sha256": "cf983fb1e1b66d2d458aac29c78315fc9df06647e0c59ca1f73ab62603410a03",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta004",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta005.txt": {
+  "sha256": "de796c39a57255d411e19746f91294d67aa560e81b8c6764498473b972921c3a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta005",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta006.txt": {
+  "sha256": "59f118891474eabdad9fd8d94637735cf4805e14a75a0467db5acdaf016a86dd",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta006",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta007.txt": {
+  "sha256": "6a8f2317ec18546efbbec365f371cdc1e2bff87b80a67a882e85decebee96798",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta007",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta008.txt": {
+  "sha256": "f529524981ef51dac37250b019baac11dda8bb112db3529457fbf8f85af42f2a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta008",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta009.txt": {
+  "sha256": "dc8a7f0fda76ee2d20e085c2a0287a695a3cce366b57e8e0fe23a23ad6aa40ba",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta009",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta010.txt": {
+  "sha256": "25f08cfba156694cfaf6ddd6bbd3ae3ed279b9ba1136e7970de051c33dd399dc",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta010",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta011.txt": {
+  "sha256": "172c6c2956e08fd8ac94a7f1f0bd97ac28964495aafd51e9719efd11de82a5af",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta011",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta012.txt": {
+  "sha256": "efddb49311a2c2c11f2df85d23efea8fbaddc195697dc65de008a8951a8d4575",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta012",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta013.txt": {
+  "sha256": "6af00c4d256549f2cf6783bccf0ea6fc2e24e74b20a5f0243f14ee6d53d76205",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta013",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta014.txt": {
+  "sha256": "fa45682e80c635132685962d36407ff74167bb9ccb56ec7eb8968f70087029b3",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta014",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta015.txt": {
+  "sha256": "51eeb497b74f0e6c95fc1f28dc3b9408d407bd1fdec6425d0d9bc2df9fa080a1",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta015",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta016.txt": {
+  "sha256": "dfa7a9c889d89a6c23174560bf8c9c383697dc48b351e6f53a82f04d3e467028",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta016",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta017.txt": {
+  "sha256": "fec1b23fc4fa0d835aa2cb5dfb6103bdb063cd382189a66dc501c584b5d01c23",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta017",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta018.txt": {
+  "sha256": "733030f49ceb7c223c9df3f9805291988f376cfc16f00e40420dd547423ad228",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta018",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta019.txt": {
+  "sha256": "e9b2d57ffb5c3dae769d636b94da99e2c8eb898507843e0eae128a14a393aab8",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta019",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta020.txt": {
+  "sha256": "9392c04b989e92d8d9d4e61aca4073bd26cac85e2cabf6caeea54242032663cb",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta020",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta021.txt": {
+  "sha256": "969611f632804e01e431616eaa299b5ee063c8e546e3f453f6b9ce9b13618973",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta021",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta022.txt": {
+  "sha256": "ec058e9649bdbd2dbe89e228177ac0d84ff32a5a7ca98bb017417cf26d00ec5d",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta022",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta023.txt": {
+  "sha256": "f4475035f5beebf63b63dba36e05da87ba837c1ccea2e0a7d177b216ace3553d",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta023",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta024.txt": {
+  "sha256": "11613388baddf2f1a26b89e3a68fa7f144117c4e50f8606c4064da20236fcec0",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta024",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta025.txt": {
+  "sha256": "33496e3465a90e7ee7e98be2c90fc66340e6050d6de1aca2deb75dcab1f93ee6",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta025",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta026.txt": {
+  "sha256": "a19c2eeffa5fc27f3d4e10a099641e1eb40c5224cef1210b4e73b184dd6b93b9",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta026",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta027.txt": {
+  "sha256": "e76bb75e5d9c38ed0a3dfb35ea6582aa3c2ac478ff7512fe6203790c7c542999",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta027",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta028.txt": {
+  "sha256": "489f9d01faa02972b27ef42e04d75f62f388645635e445c8e022ebd0a062ddbf",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta028",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta029.txt": {
+  "sha256": "f134e113e5bf04ad88a8c45570aabd07a0d9a0b5e21b5dac4ed35c789fbc0b0c",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta029",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta030.txt": {
+  "sha256": "52b431499ff8a0e5ad7bca37b1a990d253c271d3411a1c591a8d24595dbd21f4",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta030",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta031.txt": {
+  "sha256": "1c162f821aa8e3d61a347837ecd31375426c02ca6452c7c04bd0df702de975e6",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta031",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta032.txt": {
+  "sha256": "9a474a4af8aea3e4674f91db45235d0c93a66031d9f4e683908228f35786b5ca",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta032",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta033.txt": {
+  "sha256": "83c4be033a518b6f15835f84ebdda1813b5a3b7bd82041f81ab945fda2785113",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta033",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta034.txt": {
+  "sha256": "7fd43992cf5f2dd58dc42769ee87bb02642c3367b71249d98767233dd0ee3d00",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta034",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta035.txt": {
+  "sha256": "55f146fbb49456267f0610d6c237428f1bd792c070ba02d5912ab81133170879",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta035",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta036.txt": {
+  "sha256": "4c556e99f8417605082373a317559942026cffd3acd22560b84394438830741b",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta036",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta037.txt": {
+  "sha256": "760877c85fbbfc794eb3060619b83277097218b630aaed59e148c2169ad15f26",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta037",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta038.txt": {
+  "sha256": "d3ec43f80703db7c8ca51ed7b7fd87ec796436bf653500980221c9c1be931897",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta038",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta039.txt": {
+  "sha256": "ef0430e976d6f29381530a83a1508160feb44b3abe2d3c73454b76bd95e65443",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta039",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta040.txt": {
+  "sha256": "82160ab631eb457dff41dc800656e914c56f7ee5b95e94dded6e48edeb59f445",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta040",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta041.txt": {
+  "sha256": "32f309b32c8c562c16c00ba857e1521d517e90988dfbfb57956637dad383873f",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta041",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta042.txt": {
+  "sha256": "239249c5add532ad2eac833e3cbc8ebb45919e7a17db21038b00acd572e05c44",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta042",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta043.txt": {
+  "sha256": "e1f994c560beeb4c4455fa25497c9b954cdb3cdffa465e873ec16d965e8ebed5",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta043",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta044.txt": {
+  "sha256": "785bd32aa3324e9574ad467c38782404220d969579775a4aef11866db4100156",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta044",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta045.txt": {
+  "sha256": "41bdaa00cf27c415757a9af8893d817b523050935fc1a5aeac213055630d5bf1",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta045",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta046.txt": {
+  "sha256": "c7883cf9e865712abe849003abea2063ef94000774bc5a50da0ad89ddaf3be5c",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta046",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta047.txt": {
+  "sha256": "24a6d4f2db795ec69216d892437c9083f85c0b61cce0c25162a8de780c9f7d67",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta047",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta048.txt": {
+  "sha256": "c15bc34c193214c6f5a3e22098ecf6304d69f184b24cf032fb814540dacaa75e",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta048",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta049.txt": {
+  "sha256": "b585c063d9313e9ed7b6199415a62cd1d5ad3e35e9dd8afba8898b12b22845b9",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta049",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta050.txt": {
+  "sha256": "a0ffcba407995b5925c208b5706af6b24cb8f2cd249643d196344a49d6c345b9",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta050",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta051.txt": {
+  "sha256": "0636bc92d99b59e8773b9622c6369c98aee0ea9e03d1def98da3f2ff046000bd",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta051",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta052.txt": {
+  "sha256": "e109efaffb021324e809d3edc9d00065ae188bfde435c695686dd3230d4074c3",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta052",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta053.txt": {
+  "sha256": "6331a9e1ed2261b830ae34c731ad7e738685ede2befa46d8b82b923b76ae08ed",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta053",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta054.txt": {
+  "sha256": "5d620b24eff411d45f58aaa7a0b0f22c9c9d728f64823c7271824fd9800033ce",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta054",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta055.txt": {
+  "sha256": "e02225b359df8d1afc89adc4cbc337881ede3d88076b9b804dbdbd6d37f6a28b",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta055",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta056.txt": {
+  "sha256": "15b0e3587df1c67e83359f706d59a28c81ea694ff08f26e7844652bef539c1b0",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta056",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta057.txt": {
+  "sha256": "eda6a4e81d4f22e9668c9def6bdc5a32a08031c730c5d42456a6fef392bbd60a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta057",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta058.txt": {
+  "sha256": "5ecd270f7c4d07f8250ab6e914e639b0299bc3a8de24573eb59ec1821bb8065c",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta058",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta059.txt": {
+  "sha256": "a7a0c9bfc3d000472a748d4cda14d633d70093fcf7961999c6a0438a18a35af3",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta059",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta060.txt": {
+  "sha256": "00b22c4e78e097b18b606e0ead2e66147fe67f06d4f916df7f0dfa9469f1ff57",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta060",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta061.txt": {
+  "sha256": "d225a8261499d4e25a6b710ba72d6f15f8074b4b8b42de4fba67e109f3c82475",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta061",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta062.txt": {
+  "sha256": "2eb4a5291f374eb3893a3dbb24bae76c5ccf66fadae7429013f1ecf502b108ba",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta062",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta063.txt": {
+  "sha256": "f8f40848a40ef7c2f9dbacb15221b11a6866b3e745cccd40bbaffc77ae1d9ed8",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta063",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta064.txt": {
+  "sha256": "069412289b3dbae71902641e4d08fb4e56b3c79019d126b6663577d1ed9f2342",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta064",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta065.txt": {
+  "sha256": "828751c4f8ef998636c7d07a94a99600a44e321a580a02045e7891bf0f9d4853",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta065",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta066.txt": {
+  "sha256": "3eb65ed920c3c168ecf42cd2460699b7657147929e2b743f1aca6368ce9a2cd5",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta066",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta067.txt": {
+  "sha256": "6a828a92bcc5c6b310a9a2f2fbbbad24bad09ae01e96663d01ce514950f41001",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta067",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta068.txt": {
+  "sha256": "e67ad1ffb5a0eede6de8bc889c84fc8b24a3a9412614e3d7736328830537bc62",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta068",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta069.txt": {
+  "sha256": "77072ac71603b3c8cf792cc6631b1c5efee0a056e0a531dfceb2963c586e89d5",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta069",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta070.txt": {
+  "sha256": "a8aa737a58d2d0e26d27496534a6d4a393bb0edaaf95d0bb708aea6f0aba8aad",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta070",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/taillard/ta071.txt": {
+  "sha256": "763dcae34b9fe2eb586ec6ef66f9a92c0bbf909cacf7a8647921c7e1f602f7d9",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta071",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta072.txt": {
+  "sha256": "01df385a37e7dd7652b4cc2ef3a080660cfb99f955e0f0c5eb3de8c9933f0a72",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta072",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta073.txt": {
+  "sha256": "2a7f03c348624cda40e60bcd0e60c90e14b61890637e74cae6baa95ae0089198",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta073",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta074.txt": {
+  "sha256": "87c70cb3caf5293d9191815d57397d89be10c1e44cdbd4e9a95981c5ee3bdfe1",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta074",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta075.txt": {
+  "sha256": "5f1c1cd7719a6e434291dcca4a2852d7ddaaefd657ad78e4eeae51b3a19e404d",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta075",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta076.txt": {
+  "sha256": "919c9afbf9b029b684b82e5958324fbf0a509e3820b8b834ea9e34ffb271210a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta076",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta077.txt": {
+  "sha256": "61af83d3d62c949020726db08a10e43cb1ab912311dbe235d8971670826538dc",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta077",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta078.txt": {
+  "sha256": "76d3d6a24c7c847a5815a404de16a1889fd90be284d60ec9602fe8bd3959d04e",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta078",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta079.txt": {
+  "sha256": "47e3757fdb057a675abec006e28ca2e0216d79fe0cc30d1ee6fac7b90d56f415",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta079",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta080.txt": {
+  "sha256": "4fbbff4306be4423447d8f83f1e86cc174810ce0a7d8aa7620f96345c61d2d1a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta080",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta081.txt": {
+  "sha256": "d3f6c832f9a03ff8da0861bfc10c44614bb0aeefbeef3d2aa15ed2087fa09d8a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta081",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta082.txt": {
+  "sha256": "aa3761035ddf1c4045184abbeb49d2a9242b4cc93dbadbfb5cb184cd77f53b6a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta082",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta083.txt": {
+  "sha256": "8d259a00e24539663d2082770f72568106587ae3c50bec31564547e8a1958986",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta083",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta084.txt": {
+  "sha256": "0343330629d3b9a0b9c4028eb7d005d21f1b1cc0fc4232a5d3541cadaebb36da",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta084",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta085.txt": {
+  "sha256": "92685232538c623648bf37ca5d66c022060a44e3538bd559b22df6a33dd615a0",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta085",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta086.txt": {
+  "sha256": "6114ba3a61aa0f3e6e4a65e73ca9a5eb420bb2e3d2fc6e76670faf14af2ad9cc",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta086",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta087.txt": {
+  "sha256": "e93cd2f3a6dba80d30897217e13b0792d986c0d618cba32075f2331fc7be64ea",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta087",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta088.txt": {
+  "sha256": "8896863a29d1bcb6547ee8ff80c8e05adb43f967ac49265435b69db55bda9e71",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta088",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta089.txt": {
+  "sha256": "bb8fee9f5a5a932e962d766bfe5c14c1fcbf602823ef86329b187a471808fdda",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta089",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta090.txt": {
+  "sha256": "9dffc4d7002f6e7074bb762df46a90c882dcdbf3e29e9521a59d2ccf73e7d626",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta090",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta091.txt": {
+  "sha256": "23535ea9398800871af510796bbcf20e451e81b8770bc8eb58dd21e26d9cd87d",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta091",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta092.txt": {
+  "sha256": "a5f791d14eafd99a47c76659a23349c40917464a9c436261bd0b3aa7ab051a92",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta092",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta093.txt": {
+  "sha256": "7c10fa836391b28fc8b14fa8c652d15e9c91ce10e6c292c4cc492e3398ae9781",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta093",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta094.txt": {
+  "sha256": "628f2f5987cf4fef2058549faec8d5849191d6dee30d20a545fc3914492fbe2f",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta094",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta095.txt": {
+  "sha256": "1ada59f8093685a119bb05237bda50878cf2454d3e9ace1f96613d1f81402f5f",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta095",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta096.txt": {
+  "sha256": "4b200f625181366f8e59bfd0347a7b934cea9cde7c6b7c6aa2908e87614cac9b",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta096",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta097.txt": {
+  "sha256": "da6d7e743100e32a9d5e614dcb07be4a34f75472d29722744cbbcf006a82af13",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta097",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta098.txt": {
+  "sha256": "0c67bf6f1405a44c0a79acc32ff90443e1692dd1c5ef83991cda5f839bdaa331",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta098",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta099.txt": {
+  "sha256": "840ef56566cee4612fc55526166a749b521a07185d4d132d87396ca6451d4388",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta099",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta100.txt": {
+  "sha256": "ee45019ad4d4e7402650a9d93d3789f60c180fe4e018d643a82e2c3adfc417b4",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta100",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/taillard/ta101.txt": {
+  "sha256": "9a6992113be9aa8630bd3ea7cd3ae6166b7b21062c449b685cb7a660e5e37c86",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta101",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta102.txt": {
+  "sha256": "2a7dc77c43927a1e7443757e118b7785ed8cfd80e501fd935d1fb168a2a5237b",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta102",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta103.txt": {
+  "sha256": "416e6af923e0c661774f02c2f1ad709897b6b418dd0e7904b492727c9df3c5e4",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta103",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta104.txt": {
+  "sha256": "02745cc470d763a6fe7fbdfb5d56b2f7f71ed69ed23f99d2e98b800554ad340d",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta104",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta105.txt": {
+  "sha256": "b8ee63a0774712eb7b9a6fdcb7a23b44897502a33712898db933b9925f30ff55",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta105",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta106.txt": {
+  "sha256": "47f4e1c15b7faaa637c0858742b3e995aba2d70e40b22899fbad43cf339d1bd8",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta106",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta107.txt": {
+  "sha256": "32b84e7c042975b4d1d455af83dcd00ad4153a72559f60322a47a555ea90b6f8",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta107",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta108.txt": {
+  "sha256": "d7abeab28d43bea09d921f9987d91bedca1b3e84679db3f56c70e1d35041c081",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta108",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta109.txt": {
+  "sha256": "8976a13b1c7f79d0c63f6f3c4dd9149e9c3b4225d14c69af0014325445bde99d",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta109",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta110.txt": {
+  "sha256": "62db0d95bfe733b3e7f8d76c43c003d8f4ee754bb89b781cd689a64bed8b4a42",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta110",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta111.txt": {
+  "sha256": "9f51c10368fa9d8c43f0c476f52c33499b86be42336f73da76a5c6d5e8895fe9",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta111",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta112.txt": {
+  "sha256": "c8b841584fe47c92a4a7b7cf684c9caacf7dc5a835c8ecd9a1821dc4c2c10f0e",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta112",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta113.txt": {
+  "sha256": "0ed2d7544d507c467b3cef55bd7ded54e2b41927457e38ed30956744818049e2",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta113",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta114.txt": {
+  "sha256": "4c2214237cdb0e5adc8f44c043029850bfc213f089277e9837d7993f6a59006b",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta114",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta115.txt": {
+  "sha256": "0f9b217d3648acdeec422b993278f261a4a1de3e2d823ddccdfd65ed94f0b782",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta115",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta116.txt": {
+  "sha256": "e5de842747f0da78d72593a80e3b8f543b56fd5b7dfb1073d1936e38a8eabfa4",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta116",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta117.txt": {
+  "sha256": "7b409b94f51a02ff45af5e2ace4994231f9567e330d08f775ecb0cdba39681fd",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta117",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta118.txt": {
+  "sha256": "7b486f4ad04db74d2bbcff34982c52353502155c54adda821768eba26c147a20",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta118",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta119.txt": {
+  "sha256": "3e089c2dc4ce4d142038bd56f4e273ae1b6e372414c3591f0691c3399172f52a",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta119",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/taillard/ta120.txt": {
+  "sha256": "bbb7ff5c56de48884b0c229f1d369c706c608ce5fdd8443b24317dca72802ec2",
+  "problem": "pfsp",
+  "family": "taillard",
+  "name": "ta120",
+  "n_jobs": 500,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta001.txt": {
+  "sha256": "5089a5c76fe9f33ade1135cdc8fb7659216a434a6f4f3866852110be492c1b20",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta001",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta002.txt": {
+  "sha256": "491d4cf67f9bb393816a09e4fd33e74a806c9c48dd6beac49af02334a3eede3d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta002",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta003.txt": {
+  "sha256": "83aaa5ac3de9fd5be1d7b2e20a1e7d7d8f2db938fd028eb1e69b1df35f78d469",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta003",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta004.txt": {
+  "sha256": "6435876da81ab9f5047bad11017dd17ec96aa8f516a783cf7bf9c175c47a46db",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta004",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta005.txt": {
+  "sha256": "a2d5b12963d12219bdea277f6d95c46140a50323247282b804665ba359bd7d05",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta005",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta006.txt": {
+  "sha256": "e2cf221d02ab9fdc4a68938b62010775cc6bd0fb24a731d689b762962cc8299e",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta006",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta007.txt": {
+  "sha256": "438f18b4cb5a6c1f4b743576924b6ec26a52df8c41e319f9cf4751588e52a142",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta007",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta008.txt": {
+  "sha256": "21af5a17c69555a21911c7e9ab969484dd098d5c23e1ca6302a6c9b1f53461ed",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta008",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta009.txt": {
+  "sha256": "94dbba4b12b635f510b0f26c7605757131acf00fec0d5ff19a16211c846b30a5",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta009",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta010.txt": {
+  "sha256": "229c0fddcbb92d0bbf39b449febfafee351d565d718caf86ec749812d720a7d4",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta010",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta011.txt": {
+  "sha256": "58469cb1ae16cc8e9dc854a3ded2f4270726316a8c4e0e2ddeae247a58053627",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta011",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta012.txt": {
+  "sha256": "3d3c864ea30b730ab73119eadc89aeb0885d400f08b6b658a2448803df76fc80",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta012",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta013.txt": {
+  "sha256": "c8a358c0679fd89aa6f9a50006c365e0a4aa925ad281a1c9941a16302c43d869",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta013",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta014.txt": {
+  "sha256": "1a24769176f4c01c9ef670e2b09bd248765e1db72f68bc7e6548dba17c1fbffc",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta014",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta015.txt": {
+  "sha256": "c33a62febc56afd82e6e013c87c947f166e481e9205d2d101114e4f4f2331d01",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta015",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta016.txt": {
+  "sha256": "0d10df9878461cfcc8eeefd3fa78c0506da13f470f717bf060378ae3f720f8a7",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta016",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta017.txt": {
+  "sha256": "14780179e97fc0adac619480657a532e789a74fad27e61be4f4ef11df1a83aa0",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta017",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta018.txt": {
+  "sha256": "59d811dde25cd457bb26c2af417f4e242283de60c50e0040403b4ab8b8560112",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta018",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta019.txt": {
+  "sha256": "291ac3e1541bd61fda4ae251e708cd24a9c85d95278ddf9a1f07d04c3c0f292b",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta019",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta020.txt": {
+  "sha256": "2c4e2f6997a9969a0cdb9ea74dd22ccdaa71b957e44b3fb3a0a233a624fe8e5c",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta020",
+  "n_jobs": 20,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta021.txt": {
+  "sha256": "a6dc628b2e1d468618ab4d949e57701c57250f21e368da52ad490e5397901457",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta021",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta022.txt": {
+  "sha256": "58f58feee943ebc9d9edd080fb536c59304139ccb25ab7a085ff01175a3c5ec8",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta022",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta023.txt": {
+  "sha256": "037080f5f887b50a245348a74c90cb913e8412d45155ff1c944b785ca51c7906",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta023",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta024.txt": {
+  "sha256": "fc430fbffd92002dc9cb8662583b1a176aa8c4a23ca38bde731e87685db3927e",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta024",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta025.txt": {
+  "sha256": "93fee979a9bbde7e3047a17c8232e3246ae7ece7099772b26c07a31195987f94",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta025",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta026.txt": {
+  "sha256": "565f75c015a01e9fe99115bff2c183074e7b240264a6100b0eb9d73565f81c80",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta026",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta027.txt": {
+  "sha256": "08120084ef87bdf4e179e899afd7f269b443291efb1618101c8694b68caf8102",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta027",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta028.txt": {
+  "sha256": "6e9a2ba2eda939879125ad5c365e7ee35cc2c8f1af2e8611727a6c670faafc68",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta028",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta029.txt": {
+  "sha256": "f9b55da2f2ab18395150b20e552498cba021619bc439a491a545730940418939",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta029",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta030.txt": {
+  "sha256": "d5ae4a731843d25f542d49e240908b27db8ecc0ab36be4b1de00f7203887ac1f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta030",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta031.txt": {
+  "sha256": "8067d59592cd9c107abfd09b9e26c40d863a2bbe9f136ed0c78ff6aa3ae27fe3",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta031",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta032.txt": {
+  "sha256": "9217f790de09ae45419e2f1bf8dc4bb9485f9fd15f26dcb70ce5feb645cbf817",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta032",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta033.txt": {
+  "sha256": "9244fd56f71f4cda20bc661b99bffec0d432e5a02d550427034d55a275a26ab3",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta033",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta034.txt": {
+  "sha256": "ecbbf3978138d3e71aaf77abf4cdf6bd6c4049b3b961517adc3b12cdf40c679f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta034",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta035.txt": {
+  "sha256": "90574c5ebabd59fd1fb7401277dcee45ed2da43e726bdaa65fb261ea4d62053b",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta035",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta036.txt": {
+  "sha256": "7d639146f29c555265aa894f324444ecab3af4061fb5215849f6ba025e905a9f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta036",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta037.txt": {
+  "sha256": "2cfd49d78212ff719310febe07b655808dbe0a4399d58efc6e3680d81d64f72d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta037",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta038.txt": {
+  "sha256": "713e0fae2ebc2e6f403c307ef072a0e5ad2c4dabf7bef16f8b078048b6cfab0c",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta038",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta039.txt": {
+  "sha256": "0067242ddf72fd320726954a04a41a4e49b776799646b05ac2e8c89fed7a01f2",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta039",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta040.txt": {
+  "sha256": "2663442942d07f3059425372d4a2c7e05a4240eff67afe34e18d3a4f7dc8b80f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta040",
+  "n_jobs": 50,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta041.txt": {
+  "sha256": "eb39690e9d9136dec7ae1448b2775da4c351f304f88e72330116d22a8fdc0155",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta041",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta042.txt": {
+  "sha256": "9e2b456f3794904ffef254981a6fc36c2b0233aa64f8b3c261e096b9154549eb",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta042",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta043.txt": {
+  "sha256": "e050c723f9e614f8d6c947e451717b00b15fc5facbbf57db25720397a10dfe38",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta043",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta044.txt": {
+  "sha256": "f5ac769766b33925b7910c22b61483b44880707648d336ee979b2fa2ba4ed00d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta044",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta045.txt": {
+  "sha256": "5839a11197f5be6f3ee9e378a4d7ed5a455dcbdf86deadea592f4830b5fda72f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta045",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta046.txt": {
+  "sha256": "7d60ca84b1986478df5d1a4eab4f42eaf25370c021889ac1e471c3e139907f5b",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta046",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta047.txt": {
+  "sha256": "3b23f37f5935bd7e11ef6c612332f6ea4e9f416c40522430895817f75db66c10",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta047",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta048.txt": {
+  "sha256": "76621c60cb35bfd627c228b6cab627eb690628e03caf7d42cf360c8b639d394d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta048",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta049.txt": {
+  "sha256": "76a44c0a627307278a67ac8862f7f28f056f39e8ba171ec91ef8d16f8e13605b",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta049",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta050.txt": {
+  "sha256": "9c94ec8936b960d7fbe0cbde1680d12f94ac90bb7624301438ada19bac139884",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta050",
+  "n_jobs": 50,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta051.txt": {
+  "sha256": "15217b24e30e97a387d53497399ab900eb5ad213528968b16ce17dcde5861cc8",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta051",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta052.txt": {
+  "sha256": "edd4cacc97832d0c3f2da4c63404d1e97ab7457aa98072643433a056dbcb610d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta052",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta053.txt": {
+  "sha256": "8f7739e80a982f84ce867ccc19fa55350297e1d5169f0851239df0d60c6e9b8a",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta053",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta054.txt": {
+  "sha256": "fb784fd9461efb42d1af1d224ec4b653af6060b1cf36f5641f63a9dc781ba22d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta054",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta055.txt": {
+  "sha256": "8a0e27a8a027e8a9b5a6ac5c578d85d6d475a3c41d19e7b07b1ba8870fb94d6a",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta055",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta056.txt": {
+  "sha256": "ec3b44eff9980d25b14bcb1181d0f24ab465de409bb873f084027bbddd5cb6d1",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta056",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta057.txt": {
+  "sha256": "b86fcaa1dd70befcc89d74a16e89f10fdd1f0189fb71cf7350bf7b00a8b9b232",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta057",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta058.txt": {
+  "sha256": "80f0c8a4107e8216393948c81a744c2b8dbd80b9a00d186f17ba14177dd863ce",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta058",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta059.txt": {
+  "sha256": "4e59b7a692fdee19a2bd640edfba73b84e950fb43f4d4adc432237303fc540f8",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta059",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta060.txt": {
+  "sha256": "135a69033a21751466d8b5328ab424c2df2ec170ac009e4d08d0eda39b80240b",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta060",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta061.txt": {
+  "sha256": "b7bc757e555b6ace164264712c981c65109228e61d451068f69f03f51e9fde5d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta061",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta062.txt": {
+  "sha256": "f2e4cfe3ec70b5cf1ec4a34148cc4bc4715e951e37bdc7a042f588114381a4ba",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta062",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta063.txt": {
+  "sha256": "8d7d4a88bdee093c38f4b7464a75a2f418eec46d09471fa4dca3e70a830acfa6",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta063",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta064.txt": {
+  "sha256": "4ce467cfbbf08a20502132cde1c02493f889680445366602b51c4db55e1ec571",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta064",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta065.txt": {
+  "sha256": "8550daf33507cd4e68e3f9af1ff1830eaa2b112940a490b7f99b9db584ba5cb1",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta065",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta066.txt": {
+  "sha256": "740fe11d0d7af9ba1f04e9e6a8d72e52218e7791d7a3595f4cfb17bce1ee9252",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta066",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta067.txt": {
+  "sha256": "797a5a8921742c26ce61ff5b9885bf4f1dec2324baa70a78a1daf53ce79a3f8f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta067",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta068.txt": {
+  "sha256": "062a97c6d81ff78014de3d25918104248811a5ceb970fac2b1ef7507141ffc35",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta068",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta069.txt": {
+  "sha256": "3e725815f6e66f360380c75b92522ad179eaee67bac8cdd0d15b7d5b164a50c0",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta069",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta070.txt": {
+  "sha256": "2f4da607949e05295e070ad7d0ce7909795a141645695632f25438ca82767279",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta070",
+  "n_jobs": 100,
+  "n_machines": 5
+ },
+ "raw/pfsp/duedates/DD_Ta071.txt": {
+  "sha256": "8749177761c8bc6ab503abd32dcfd7af1c6635fcacf707fb76859ea692236623",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta071",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta072.txt": {
+  "sha256": "b0ab9ab1fa857c5c900985f611a659e9d01ef1b12b2e6a067300da0a1f4bc775",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta072",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta073.txt": {
+  "sha256": "0e078ef49175102c11b9562852a3019f1049549d33379903a4efde626797471a",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta073",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta074.txt": {
+  "sha256": "12d5f30f9f56312ff894fa75b2dbc7880476c06f0aa6c43a49f264521e0ce910",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta074",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta075.txt": {
+  "sha256": "dd0ddf8a4689c4eaa2cd58ea3d4de8f2a72f800c39d3702787a4e44e0a3c1ad8",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta075",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta076.txt": {
+  "sha256": "56818e4a58c2f8fb5ffc7296589acdf1f25db1dd5a32766375c43061ece1d96c",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta076",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta077.txt": {
+  "sha256": "e786ea8854819dd29904dc3efda10bb70d06a628c5b455598be36f67d8ce7e9f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta077",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta078.txt": {
+  "sha256": "28ad478ddd6388079998e0f2f369f2edbd3666d2ec6500122e85b8abf52e9a04",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta078",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta079.txt": {
+  "sha256": "1bff9890d7e173deb5195e130ff9906086e46d2cfd86cfbc445f034cee9b82cb",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta079",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta080.txt": {
+  "sha256": "b7840eb0d8792ec02b8c12388f8c7c8ea5f1205663bc0df37eefba23e831f982",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta080",
+  "n_jobs": 100,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta081.txt": {
+  "sha256": "026d6bd0f42fd578f1e0776f9895901e1118f8a0fe3ee0682ecbcb209a92021d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta081",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta082.txt": {
+  "sha256": "16de90fb9b41c7b691b499803646fa02ab911dae9e206cf48354fb6a1baa89af",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta082",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta083.txt": {
+  "sha256": "59d7804a751ef1a270e39990a0fffa0d058a6dbfeafd22c8715d7f9237d9adfc",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta083",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta084.txt": {
+  "sha256": "861bb86d233c3b44402fca606b40c4535338a4a9cfa64ec2d47a474552eb50ba",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta084",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta085.txt": {
+  "sha256": "1a75a91ab2ff3d569b0b6c8ca212df7b5e76e616db0f52aefda00c6a23a1c0e7",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta085",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta086.txt": {
+  "sha256": "6a04c50fea227ea2e72cf4b1a6d788b6f21d6b9a432a8303be1a4b698b9dfc24",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta086",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta087.txt": {
+  "sha256": "e752934967fae5546fc7c9f6dc670d38d2944796cd01dee4c52290a546191b4e",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta087",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta088.txt": {
+  "sha256": "1f33ac0ed667002249b173797ed1852f50a10759ceb91d7d62cf1dd1479946fa",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta088",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta089.txt": {
+  "sha256": "d5e1981776b1dff595f0bdc637123d2a4b7b00101f5c6913fe086a9ea89fefcc",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta089",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta090.txt": {
+  "sha256": "2e39df8413ce6f5c8ae2aa98a2c34d76f0f93bcfacb9c3b4a132e9677804f17d",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta090",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta091.txt": {
+  "sha256": "a0c5b7b63278cff00667a6d8148f46529ec95228f40a0248505c234d5e1531b0",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta091",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta092.txt": {
+  "sha256": "5c978c3b1bbd476924b47b856cd67b5dc0690b9dea09826ffc06ecb5650902e8",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta092",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta093.txt": {
+  "sha256": "b162441c6429b1e067055f0f34763a1d6ba85b1d31b5ecef8339b7e9fd705042",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta093",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta094.txt": {
+  "sha256": "e22019b3861c8bb1a52d584e60858fa8dcbae03ec3193e5a8f5231c5fa28dd60",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta094",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta095.txt": {
+  "sha256": "ffa52db68fc3b60e90fd856ac6d7f62172a3ebe61a6e455f07c366b090e6021b",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta095",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta096.txt": {
+  "sha256": "240fd2775c90949d1467c829293fbb5add7ee5cea4bcdef26709c0b71d7c2e05",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta096",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta097.txt": {
+  "sha256": "24f03f9a93654994c7bbead66ae346e25bc1907befd3c0827235cc23a29dcad3",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta097",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta098.txt": {
+  "sha256": "7327a41a99d3bfeb6c55ae5b3d3cec34056e6b47f2b70869832c836eec701d96",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta098",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta099.txt": {
+  "sha256": "920f150024a25efc34d9a55cc8cc1ee5be12701b77459d67bf313a15739393a9",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta099",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta100.txt": {
+  "sha256": "7f9293ace74e3a6cd7aef5c16cdc4d8a6080bb38e526c164cff322bcdb6f25cb",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta100",
+  "n_jobs": 200,
+  "n_machines": 10
+ },
+ "raw/pfsp/duedates/DD_Ta101.txt": {
+  "sha256": "c873cc6a8c0c86c6b025d2164155cf680ef94364b627cdc3b924f49bfc204b89",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta101",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta102.txt": {
+  "sha256": "052514d21dc49b29fa2c922257708d4e6e8873eabe1c86deb1775013153c32c2",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta102",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta103.txt": {
+  "sha256": "f8eceeb40744ebfb13e6f88b4d999af56cdd32f23c78ebcfe086d393109cd24f",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta103",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta104.txt": {
+  "sha256": "38d1d4482237c12ca191892415606389d8623dae410e7af2ed35783bd732e64c",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta104",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta105.txt": {
+  "sha256": "e999413a674e7209557818b7f816b56927bb00a75a27be775204c8d95628066a",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta105",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta106.txt": {
+  "sha256": "956f5330dcd339383f49e89e86ccc918025e45e0abbc9a9c0bee8780101b6e81",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta106",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta107.txt": {
+  "sha256": "49199d2264672343104bd3a525e5b1aaa49eaf1aa0278d08c33e6b1113bddebe",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta107",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta108.txt": {
+  "sha256": "67698bd1a78f60965fa6b3c84a3500b52def0063212eb06a43a7b6f3037b2345",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta108",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta109.txt": {
+  "sha256": "11d59367e71561e3299276ae6d51558a996c67da33aa22c4e32e779d8175db23",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta109",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/pfsp/duedates/DD_Ta110.txt": {
+  "sha256": "4065ed72fcd77095875855ddc4e3356091ae4ce69d56e36f769bb9d83fb1be19",
+  "problem": "pfsp",
+  "family": "duedates",
+  "name": "DD_Ta110",
+  "n_jobs": 200,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ft06": {
+  "sha256": "fee212360082ab31d7a6f375e352dad79973e17e70da40d14fcce5400a721a1c",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ft06",
+  "n_jobs": 6,
+  "n_machines": 6
+ },
+ "raw/jsp/jsplib/ft10": {
+  "sha256": "eff0a40841b2160661f64bfc94c77a3d02d3dcfdfab9c02bf39f7da1153891b7",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ft10",
+  "n_jobs": 10,
+  "n_machines": 10
+ },
+ "raw/jsp/jsplib/ft20": {
+  "sha256": "5702cbc10318b52ad728ee94ed6fb862387008246cebb5d9cf9661f41f3ca7a9",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ft20",
+  "n_jobs": 20,
+  "n_machines": 5
+ },
+ "raw/jsp/jsplib/ta01": {
+  "sha256": "eb6efca2f3b22f29609abbbc15acc3ec33cac91eb2b75097aad343fc6930623d",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta01",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta02": {
+  "sha256": "fbaa2020bd8e67526dbdc46670fac4a77bf8d183a4dc61b45759a0c61fdd90bc",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta02",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta03": {
+  "sha256": "c78693f564896fe33485c4f71bc16ad768dc3dfa738e5e62c35bb1ab4c42e131",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta03",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta04": {
+  "sha256": "222e4f080ebaa120f1279b2b434e3afe70a2eb92d13747fbc115e39b702207b3",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta04",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta05": {
+  "sha256": "d816516c19ede6ba15db25e44ef160f2fdb964f078ffda92a5a2f25ca6f456fb",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta05",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta06": {
+  "sha256": "616bd9ee51e375fe39dbf8c33bc5896a4c2750a7e439b523c632e452ef263447",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta06",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta07": {
+  "sha256": "ade2f5698540eec124b3a230f711167d01ac6ab0f2995f1a625b27c10c2d906f",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta07",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta08": {
+  "sha256": "96ffe26579f0eb865ac3da96ad67c4083f1df6434d07961514324d6e57c74e19",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta08",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta09": {
+  "sha256": "8a25ea98bb24ac37f350df332ce6188c84f22f3ffe2993d64f86371c44211ebc",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta09",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta10": {
+  "sha256": "f720a68f44474a77c6b71122bcd07fc2fc2a0bb4a87a74f5bf569b3a2e61cd96",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta10",
+  "n_jobs": 15,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta11": {
+  "sha256": "1e55a9039437d95715a7f7d0f419585732e6a0fbc707bbdf3e5a554e30357072",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta11",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta12": {
+  "sha256": "fda8719335ca2d1374400a4934ab2410f59d8ac1db651421d793ad3eba70f9f7",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta12",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta13": {
+  "sha256": "28495d17354a1c4c093b78dc9d2097ca8feed70caea2f47c02516b76c8799351",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta13",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta14": {
+  "sha256": "f294ea711d1332ef332c116d359c9e33c362bb9bf445256b4376d4a4edc7cb81",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta14",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta15": {
+  "sha256": "c9043e956dadef3dacf1af7abdd5d359e3f18e5831c73cffb542877a58e3b170",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta15",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta16": {
+  "sha256": "2593fabae1a8d6da82d3f39e30aac3f38d29dbf1d1871674a6bb128bd8fccaa1",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta16",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta17": {
+  "sha256": "51685600e9a157800d899d70bd95a41b2430e452272895559542d6fbd5adcf0e",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta17",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta18": {
+  "sha256": "3eb4ca89eb680fa852a9d98d0ced10489d1a37685d504e588864e350758429a6",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta18",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta19": {
+  "sha256": "60ffa166caca075f0ecb21be1ba0b9219091c78dc778322f0631cc24ec3461ec",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta19",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta20": {
+  "sha256": "01623ea01ed502de1cecbfef4fc51af421aa5b3726f3847edeec9d91a7de4a2e",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta20",
+  "n_jobs": 20,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta21": {
+  "sha256": "7b3c36912f04636a01991787fd7cf29262fe2c3e46d2272cfc25e102677e6488",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta21",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta22": {
+  "sha256": "6790f54095b75a11c412a9be3f2dc3c84ab47aee1c9c900be5200ed0575610c2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta22",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta23": {
+  "sha256": "5596949f7ee05e7b7c71ac5cfa2d56335b7a7d2f4a5ca57c11612c419db78063",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta23",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta24": {
+  "sha256": "8836e4edf0fe0cbb357b2de318af3a02eb75c5a5d9a14bd62938689935b7b3c2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta24",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta25": {
+  "sha256": "12ecc99e2c7bf40b3dc255b15d006aa9811b8b1a8869be597575ada66767a588",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta25",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta26": {
+  "sha256": "9e829603d5a78368539b7a8563bd2c09b8f592331c432fd3f8d443286c06886e",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta26",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta27": {
+  "sha256": "b1288da71713d3ed32f446c30c73a5c841c99d47234fa409b783066633ba04cc",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta27",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta28": {
+  "sha256": "813a4fafd8d425199bd434f55ddc2f4662f1f16f2d2840aba664609e83b3e642",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta28",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta29": {
+  "sha256": "c026a17068a374e4b504517904b0e6109905f5dc7c6c648f3aa15ff3df73b1ad",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta29",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta30": {
+  "sha256": "b5ebe1120411a1fa6b562f25dc5a23418700cdbfe93d000149236e3d54d14fa6",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta30",
+  "n_jobs": 20,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta31": {
+  "sha256": "5080c536668a2069096860a19e431ba2a07719f4f21ae0ad4f39effaea2eca65",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta31",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta32": {
+  "sha256": "5c4fdf2428cee41ea90cc06ba4bbd166227eec892d24019e945ad5002c0e3462",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta32",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta33": {
+  "sha256": "e2736ecb96ca80559ec94f7c9bbc724d6abf2a090e23c57dc284e20ee9e14f25",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta33",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta34": {
+  "sha256": "ed08be8ec884e4efd0452489d5f998652857f44f541cd24bfc2a4995dea14984",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta34",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta35": {
+  "sha256": "8552923d25b1755b1d449dcd4fabdaf3e86a6f872578a759861b6f5c5bedeec2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta35",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta36": {
+  "sha256": "294bb611004ee131f1e0f69a4654da43410d200b574e5d5f672130d9165f1a4f",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta36",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta37": {
+  "sha256": "140ed6e2367a5c6fd33a80dd27f2abc4dc27093fa74a0f66955fc2576bea8a23",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta37",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta38": {
+  "sha256": "60883ce61bd1670fb03cafc2c5bfcbd044c61df69f0731219750022908bd901e",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta38",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta39": {
+  "sha256": "59d8138ee7a2b27cd9a52a04354d05ce713de8c01ada79290bb2dd8ac1cbe4df",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta39",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta40": {
+  "sha256": "1b71da0bbbab761121d3df73e4c8f7e91bc4c17f46dd9f3606109704e35b4986",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta40",
+  "n_jobs": 30,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta41": {
+  "sha256": "b8491f6f3f598e387b995d4deecd672d659db38c9c8eae645560a616cd1657a0",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta41",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta42": {
+  "sha256": "3a57630ad165a449c4716ce6891bf3a1065bbe72f2d5720895a38a71cc618eb5",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta42",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta43": {
+  "sha256": "f9fa89d962b6031e9b9d165c08306d13f17d63abc02a2c8fa3d74199b8c8d2a1",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta43",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta44": {
+  "sha256": "8a29ebb48ca456835732f71f8e0d9e2b447b688937cec021b83d4144bb28fa99",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta44",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta45": {
+  "sha256": "2f7e9303f5cdf68b198eec511a5706c29bd08915048c60744f32f828a4a5362a",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta45",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta46": {
+  "sha256": "80d82ca8f08a1057291e40f72027822533e59ecc9440f428060b87961a11da9e",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta46",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta47": {
+  "sha256": "12109cde4dc79bc98cc1bdb504b4881ca383e41b0480113898c46383dac54922",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta47",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta48": {
+  "sha256": "1e18dcfbd542fa999a213fb0da21c8bc22f993d6a1e2ae4a253e355a31b00666",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta48",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta49": {
+  "sha256": "41532f7b04fe95dea6d7650f5dc7ff72752bc2f32a10050968bf496bbb1a1ebc",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta49",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta50": {
+  "sha256": "9cd52e689ae2305ede04b18c4f4d12b1e72360f1eb92e8260946ae3406a119f2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta50",
+  "n_jobs": 30,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta51": {
+  "sha256": "80be589030a44dbd2bd317e30478559a866394d34526b81d54d4bf62026e7c01",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta51",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta52": {
+  "sha256": "a4e3f57615a48de12f297005178efa6b61fefc6e27bd21541c2ac08019ebbd3e",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta52",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta53": {
+  "sha256": "b137905e15bf977eebf1c60500bc0ac679c958eb1631fe8c173714f0339a0aa5",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta53",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta54": {
+  "sha256": "d7723c9f983686089ece41c2a3ffa6790eb0fdbfb6c05d23d5d4dd573054eb45",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta54",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta55": {
+  "sha256": "c26cea1ac0aaa72f99f0da73e88f15f0bd6390f5a851d6f8dbd029e3cec349e5",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta55",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta56": {
+  "sha256": "04a8d9b0823b2f997a93277e8aab4ad2d54374d6a445609166aba40ea1b302a2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta56",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta57": {
+  "sha256": "5eefc7c6b0c5b38e0591c8e71a73d1c56ffc5607f024ddae535852d6864dbcd4",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta57",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta58": {
+  "sha256": "ba9fcede7448afaff1078d4f9df8c970ceac23a2a375736e34a42c6cf15c8eee",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta58",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta59": {
+  "sha256": "778487a44de4ddf396be0b00d3b0108f9c9c3b2126ab6cfac1db6df5a7570c2d",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta59",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta60": {
+  "sha256": "b507b7aaa51496b99f8b8088b399dedfdd506855dd54cda40a3f7485c33d18cd",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta60",
+  "n_jobs": 50,
+  "n_machines": 15
+ },
+ "raw/jsp/jsplib/ta61": {
+  "sha256": "834465e271c5f4909436a37fa8572d61805be2780321b7f752110ebf364c182a",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta61",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta62": {
+  "sha256": "ae8d14978c6dd15bbad2d8fd4430ad8e7819d9969bec6467c365c32754d1c9de",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta62",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta63": {
+  "sha256": "c7ea364896db073a5a50eee474efdc554532e0c59545373122fcf0d89d8b03b9",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta63",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta64": {
+  "sha256": "6e61f9f50e422ee9a6dd2f6b348ef92966b7e07fa94f0c13e1dc6e66e1960180",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta64",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta65": {
+  "sha256": "5b879afbc3d7826ecf9699f9e3c5824b57024f4141fb88fbc29f6efb351e48e9",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta65",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta66": {
+  "sha256": "2fc49c4f86d46bd1c71463cb626288140d9a3c078e61d4b02fde7ef41d74b1d1",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta66",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta67": {
+  "sha256": "c6de835a32fbb19bc958aaca60ea95974a6ebd5a844d91b70f7e6804f43f3e73",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta67",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta68": {
+  "sha256": "ec5df67b694a43d67587dca26255223da328b14f40afcec582b9afdb8b55eac2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta68",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta69": {
+  "sha256": "8b17542bfd3adbeb0a51cfd2dfd3b0f336ad987aa37f406db2fd4f943dd854b2",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta69",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta70": {
+  "sha256": "a3cc4138411812811d46d01ff125044171aa0ddf93b3566d5f3b1b04ac97be50",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta70",
+  "n_jobs": 50,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta71": {
+  "sha256": "2df26386c3c4acb8729d99cb0fd3d9de59eb08c4966f8653ca310d0208418914",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta71",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta72": {
+  "sha256": "5f291f9d6c4da476b3fec04edfa44628b5ba689f87d8657581ebf9dd202d0cc0",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta72",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta73": {
+  "sha256": "8771e1d528795485b464ca4f947f57519f26f9b057136c9f4c20ba186f9fe369",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta73",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta74": {
+  "sha256": "1347bbf5a326f5b2f31d5817b0733826cf201431b8b77eb2ca164dd504c6c316",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta74",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta75": {
+  "sha256": "98162fb6f96201937933aeb82cedfc1eb2965ed05ff60d8c9a3d2407f2771ca7",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta75",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta76": {
+  "sha256": "687e8d2edc8523350d85f601b570d26ae3fac0fab9370c4dddcc31992cda893f",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta76",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta77": {
+  "sha256": "dc321a12c4f32e2a20edd7c65dce70c488afeb21d305f9f08c49475f72f27001",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta77",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta78": {
+  "sha256": "85b8c6492537a8ab5cb65d8581f9b058f7e4d24de3789e16b3a6196b393b3a39",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta78",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta79": {
+  "sha256": "54cba4b032262fd2219307f3982cff4868fb6fceb955b90550beb2f829f0199d",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta79",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/jsp/jsplib/ta80": {
+  "sha256": "f7640874c73ef663a1af2e4dba09285c0bf9477d35468511940f7591a0d7a2c0",
+  "problem": "jsp",
+  "family": "jsplib",
+  "name": "ta80",
+  "n_jobs": 100,
+  "n_machines": 20
+ },
+ "raw/pfsp/bounds/Taillard_UB_Schedules.csv": {
+  "sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+  "problem": "pfsp",
+  "family": "bounds",
+  "name": "Taillard_UB_Schedules"
+ },
+ "raw/jsp/instances.json": {
+  "sha256": "4abd54035bc7762ec96b81527f49ca372031466911408d66ff12762fe7882c97",
+  "problem": "jsp",
+  "family": "bounds",
+  "name": "instances"
+ }
+}

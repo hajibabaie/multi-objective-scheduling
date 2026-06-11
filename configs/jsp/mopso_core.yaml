@@ -1,0 +1,22 @@
+# JSP core campaign, MOPSO.
+experiment: jsp-core
+problem: jsp
+algorithm: mopso
+algorithm_params:
+  swarm_size: 100
+  archive_size: 100
+instances:
+  family: jsplib
+  names: [
+    ta01, ta02, ta03, ta04, ta05,        # 15 x 15
+    ta21, ta22, ta23, ta24, ta25,        # 20 x 20
+    ta41, ta42, ta43, ta44, ta45,        # 30 x 20
+    ta61, ta62, ta63, ta64, ta65,        # 50 x 20
+  ]
+  due_dates: generated
+  due_tf: 0.4
+  due_rdd: 0.6
+  release_alpha: 0.4
+budget:
+  fe_per_op: 200
+  max_fe_cap: 200000

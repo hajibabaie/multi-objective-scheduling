@@ -1,0 +1,515 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[numbers]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{multirow}
+\usepackage[section]{placeins}  % keep floats inside their section
+\usepackage{float}  % [H] placement for the appendix tables
+
+\graphicspath{{figures/}}
+
+\newcommand{\Cmax}{C_{\max}}
+\newcommand{\TT}{\mathrm{TT}}
+\newcommand{\TEC}{\mathrm{TEC}}
+
+\title{Multi-Objective Flow-Shop and Job-Shop Scheduling with
+NSGA-II, MOEA/D, and MOPSO:\\[2pt]
+An Energy-Aware Computational Study on the Taillard Benchmarks}
+\author{Mohammad Sadegh Hajibabaie}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study production scheduling under three simultaneously minimized
+objectives---makespan, total tardiness, and total energy consumption---for the
+permutation flow-shop problem with release dates and sequence-dependent setup
+times, and for the job-shop problem with release dates. Energy consumption is
+modeled through discrete machine speed scaling following Mansouri et
+al.~\cite{mansouri2016}. Three multi-objective metaheuristics---NSGA-II,
+MOEA/D, and a discrete multi-objective particle swarm optimizer---are
+implemented from scratch with problem-tailored variation operators and online
+adaptive operator selection, and compared on Taillard's benchmark
+instances~\cite{taillard1993} extended by published, bit-exactly reproducible
+procedures. Performance is assessed with the hypervolume,
+IGD\textsuperscript{+}, and additive $\varepsilon$ indicators over 30
+independent replications per instance under equal evaluation budgets, using
+Friedman tests with Holm-corrected post-hoc analysis and Vargha--Delaney
+effect sizes. On the flow-shop campaign (2{,}250 runs), MOEA/D attains the
+best hypervolume (mean rank 1.28) and NSGA-II the best additive
+$\varepsilon$ (mean rank 1.24), while both dominate the particle swarm
+optimizer on every indicator and every instance with maximal effect sizes.
+The job-shop campaign (1{,}800 runs) sharpens this pattern: MOEA/D achieves
+the best hypervolume on every single instance while NSGA-II retains the best
+additive $\varepsilon$.
+All code, data, and results are publicly available.\footnote{\url{https://github.com/hajibabaie/multi-objective-scheduling}}
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Production scheduling has traditionally been driven by time-based criteria
+such as makespan and tardiness. Rising energy prices and emission targets
+have added energy consumption as a first-class objective: the same job
+sequence can be executed at different machine speeds, trading schedule length
+against electrical energy~\cite{mansouri2016,mouzon2007}. Because these
+criteria conflict, the practically relevant output is not a single schedule
+but a Pareto front of non-dominated alternatives from which a decision maker
+can choose.
+
+This report makes three contributions. First, it formulates a tri-objective
+extension of two classic shop-scheduling problems---the permutation flow shop
+(PFSP) and the job shop (JSP)---that combines release dates,
+sequence-dependent setup times (PFSP), and discrete speed scaling in a single
+model (Section~\ref{sec:problem}). Second, it describes from-scratch
+implementations of three established multi-objective metaheuristics that
+share one problem-tailored operator library with online adaptive operator
+selection (Section~\ref{sec:algorithms}). Third, it reports a statistically
+rigorous comparison on real benchmark data
+(Sections~\ref{sec:design}--\ref{sec:results}): every processing time in the
+study is taken from the published Taillard instances, every derived quantity
+(setups, due dates, release dates) is either downloaded from its published
+archive or regenerated bit-exactly from the original generators, and every
+run is reproducible from a recorded seed, configuration hash, and git commit.
+
+\section{Problem definition}
+\label{sec:problem}
+
+\subsection{Permutation flow shop}
+
+Let $n$ jobs be processed on $m$ machines with integer processing times
+$p_{jk}$ of job $j$ on machine $k$. All jobs visit machines $1,\dots,m$ in
+the same order, and a single permutation $\pi$ determines the processing
+order on every machine. Each job carries a release date $r_j$ and a due date
+$d_j$; each machine $k$ carries a sequence-dependent setup time $s^{k}_{ij}$
+incurred when job $j$ immediately follows job $i$. Setups are anticipatory:
+they may start before the job is released, which is the standard convention
+for the SDST-PFSP~\cite{ruiz2005}.
+
+Each operation additionally selects a speed level $v \in V$ from a discrete
+set, inflating or deflating its actual processing time to
+$\tilde{p}_{jk} = \lceil p_{jk} / v_{jk} \rceil$. Completion times then
+follow the recursion
+\begin{equation}
+C(\pi_j, k) \;=\; \max\bigl(C(\pi_j, k-1),\; C(\pi_{j-1}, k) +
+s^{k}_{\pi_{j-1}\pi_j}\bigr) + \tilde{p}_{\pi_j k},
+\label{eq:pfsp}
+\end{equation}
+with boundary conditions $C(\pi_j, 0) = r_{\pi_j}$ and $C(\pi_0, k) = 0$.
+
+\subsection{Job shop}
+
+In the job shop, job $j$ consists of $m$ operations with a job-specific
+machine routing; precedence among a job's operations is intrinsic. We use
+the permutation-with-repetition encoding of Bierwirth~\cite{bierwirth1995}:
+a sequence of length $nm$ in which job $j$ appears $m$ times, the $k$-th
+occurrence denoting its $k$-th operation. Decoding constructs an
+\emph{active} schedule: each operation is placed into the earliest idle
+interval of its machine that respects the job's preceding operation and its
+release date (gap filling). Active decoding strictly enlarges the set of
+reachable high-quality schedules relative to simple appending and never
+produces an infeasible schedule.
+
+\subsection{Objectives and energy model}
+
+All three objectives are minimized:
+\begin{equation}
+\Cmax = \max_j C_j, \qquad
+\TT = \sum_{j=1}^{n} \max(0,\, C_j - d_j), \qquad
+\TEC = E_{\text{proc}} + E_{\text{idle}},
+\end{equation}
+where $C_j$ is job $j$'s final completion time. Energy follows the discrete
+speed-scaling model of Mansouri et al.~\cite{mansouri2016}: machines offer
+speeds $V = \{0.8, 1.0, 1.2\}$ with energy conversion factors
+$\lambda_v \in \{0.6, 1.0, 1.5\}$, rated power $P = 60$\,kW, and idle factor
+$\varphi = 0.05$~\cite{mouzon2007}, giving
+\begin{equation}
+\TEC \;=\; \sum_{\text{operations}} \frac{P\,\lambda_{v}\,\tilde{p}_{jk}}{60}
+\;+\; \sum_{i=1}^{m} \frac{\varphi\,P\,\theta_i}{60}
+\qquad [\text{kWh}],
+\label{eq:tec}
+\end{equation}
+where $\theta_i$ is machine $i$'s idle time between its first start and last
+completion (setup intervals count as idle). Since the per-operation energy
+multiplier $\lambda_v / v$ equals $0.75$, $1.00$, and $1.25$ for the slow,
+nominal, and fast speed, faster execution shortens the schedule but spends
+disproportionately more energy, so $\Cmax$ and $\TEC$ genuinely conflict. At
+$v = 1.0$ the model reduces exactly to the classic instance, which anchors
+the validation in Section~\ref{sec:design}.
+
+\section{Benchmark data}
+\label{sec:data}
+
+All processing times come from Taillard's published
+benchmarks~\cite{taillard1993}: 120 PFSP instances ($20{\times}5$ to
+$500{\times}20$) and 80 JSP instances ($15{\times}15$ to $100{\times}20$),
+the latter through the JSPLIB collection together with the classic
+Fisher--Thompson instances. The constraint extensions are real, published
+data sets wherever they exist:
+
+\begin{itemize}
+\item \textbf{Due dates (PFSP).} The weighted-tardiness extension of the
+  Taillard set distributed by the research group of Rub\'en Ruiz, generated
+  by the scheme of Vallada et al.~\cite{vallada2008}:
+  $d_j \sim U\bigl[B(1 - T - R/2),\, B(1 - T + R/2)\bigr]$ with $B$ a
+  makespan lower bound.
+\item \textbf{Setup times (PFSP).} The SSD-50 sequence-dependent setup
+  matrices of Ruiz et al.~\cite{ruiz2005}. The original generator reuses
+  Taillard's linear congruential generator and per-instance seeds; our
+  reimplementation regenerates all published setup files \emph{byte-identically},
+  which is enforced by golden tests. The benchmark therefore survives any
+  loss of the original download links.
+\item \textbf{Due dates (JSP).} No published tardiness extension exists for
+  the Taillard JSP set; due dates are generated by the same Vallada formula
+  with $T = 0.4$, $R = 0.6$, and $B$ the classic job-/machine-load lower
+  bound, seeded deterministically per instance.
+\item \textbf{Release dates.} No canonical release-date extension exists for
+  either problem; we generate $r_j \sim U[0,\, 0.4 \sum_k p_{jk}]$,
+  seeded per instance so that every algorithm, seed, and run observes
+  identical data.
+\end{itemize}
+
+All instance files are version-controlled with SHA-256 checksums. Best-known
+makespans and the corresponding optimal permutations for the PFSP are taken
+from the Zenodo record 4542886; JSP optima and bounds come from JSPLIB.
+
+\section{Algorithms}
+\label{sec:algorithms}
+
+\subsection{Solution representation and operator library}
+
+A solution is a sequence (job permutation for the PFSP; operation sequence
+for the JSP) together with an integer speed-level matrix indexed by job and
+stage, so reordering the sequence never detaches a speed from its operation.
+The permutation operators are: order crossover (OX)~\cite{deb2002},
+partially-mapped crossover (PMX), and the similar-job/similar-block order
+crossovers SJOX and SBOX of Ruiz and Maroto~\cite{ruiz2006} for the PFSP;
+job-based order crossover (JOX) and precedence-preservative crossover
+(PPX)~\cite{bierwirth1995} for the JSP; and swap, insertion, and inversion
+mutations for both. The speed matrix undergoes position-aligned uniform
+crossover and a $\pm 1$ level random walk. Two problem-specific components
+complete the library: the NEH constructive heuristic~\cite{nawaz1983} with
+Taillard's $O(n^2 m)$ acceleration~\cite{taillard1990} seeds one individual
+of every PFSP population (golden-tested to reproduce its published makespan
+of 1286 on \texttt{ta001}), and an N5-style critical-block
+move~\cite{nowicki1996} that swaps adjacent critical operations on one
+machine serves as a fourth JSP mutation.
+
+Which crossover and which mutation to apply is decided online by adaptive
+operator selection~\cite{thierens2005}: operator quality is an exponential
+moving average of a dominance-based credit (1 if the child dominates a
+parent, 0.5 if mutually non-dominated, 0 otherwise), converted into selection
+probabilities by adaptive pursuit with a probability floor.
+
+\subsection{NSGA-II, MOEA/D, MOPSO}
+
+\textbf{NSGA-II}~\cite{deb2002} uses fast non-dominated sorting, crowding
+distance, binary crowded-comparison tournaments, and elitist
+$(\mu + \lambda)$ truncation with population 100.
+
+\textbf{MOEA/D}~\cite{zhang2007} decomposes the problem into 91 scalar
+subproblems via Das--Dennis simplex-lattice weight vectors
+($H = 12$)~\cite{das1998} under the Tchebycheff function, computed on
+objectives normalized online by the population's ideal and worst points
+(the three objectives differ by orders of magnitude). Control parameters
+follow Li and Zhang~\cite{li2009}: neighborhood size $T = 20$, neighborhood
+mating probability $\delta = 0.9$, and replacement limit $n_r = 2$.
+
+\textbf{MOPSO} combines the external-archive design of Coello et
+al.~\cite{coello2004} with crowding-distance archive management and leader
+selection~\cite{raquel2005} and the discrete swap-sequence velocity of
+Clerc and Sha--Hsu~\cite{sha2006}: a velocity is a list of transpositions;
+the cognitive and social components are the swap sequences transforming the
+particle into its personal best and a sparsity-selected archive leader,
+each kept with fixed probability. A turbulence operator applies a random
+insertion move with a probability decaying linearly over the run.
+
+\section{Experimental design}
+\label{sec:design}
+
+\textbf{Instances.} The PFSP campaign uses 25 instances, five from each of
+the size classes $20{\times}5$, $20{\times}20$, $50{\times}10$,
+$50{\times}20$, and $100{\times}20$, with due dates, SSD-50 setups, and
+release dates. The JSP campaign uses 20 instances, five from each of
+$15{\times}15$, $20{\times}20$, $30{\times}20$, and $50{\times}20$, with
+generated due dates and release dates.
+
+\textbf{Protocol.} Every algorithm receives the identical evaluation budget
+$\min(200{,}000,\ 200\,nm)$ objective evaluations per run and is replicated
+30 times per instance with one shared, pre-declared seed list, so the only
+difference between competitors is the algorithm itself. In total the PFSP
+campaign comprises $3 \times 25 \times 30 = 2{,}250$ runs and the JSP
+campaign $3 \times 20 \times 30 = 1{,}800$ runs.
+
+\textbf{Indicators.} Because the true Pareto fronts are unknown, the
+reference front of each instance is the non-dominated subset of the union of
+all final fronts of all algorithms and seeds on that
+instance~\cite{zitzler2003}. Objectives are normalized to $[0,1]^3$ by the
+reference front's ideal and nadir points, and we report (i) the exact
+hypervolume with reference point $(1.1, 1.1, 1.1)$ following Ishibuchi et
+al.~\cite{ishibuchi2018}, (ii) IGD\textsuperscript{+}, the weakly
+Pareto-compliant variant of IGD~\cite{ishibuchi2015}, and (iii) the additive
+$\varepsilon$ indicator~\cite{zitzler2003}. All indicator implementations
+are cross-validated against \texttt{pymoo} to within $10^{-9}$ relative
+error.
+
+\textbf{Statistics.} Following Derrac et al.~\cite{derrac2011}, per-instance
+mean indicator values enter a Friedman test; when significant, all pairwise
+differences are assessed with the Conover--Friedman post-hoc procedure under
+Holm correction. Per-instance pairwise comparisons over the 30 replications
+use the Mann--Whitney U test with Holm correction across instances and the
+Vargha--Delaney $A_{12}$ effect size~\cite{vargha2000}.
+
+\textbf{Validation.} Decoder correctness is anchored on published optima:
+all 120 best-known PFSP permutations reproduce their published makespans
+exactly through Eq.~\eqref{eq:pfsp} at $v = 1.0$ without setups and release
+dates, and 2{,}000 random JSP schedules on \texttt{ft06} never beat its
+proven optimum of 55. Non-dominated sorting is cross-validated against
+\texttt{pymoo}, and OX/PMX reproduce textbook examples.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Permutation flow shop}
+\label{sec:results-pfsp}
+
+Table~\ref{tab:pfsp-friedman} summarizes the Friedman analysis over the 25
+instances; Table~\ref{tab:pfsp-summary} reports pooled medians.
+Figure~\ref{fig:boxplots} shows the indicator distributions,
+Figure~\ref{fig:cd} the critical-difference diagrams, and
+Figure~\ref{fig:pareto} the combined final fronts on a representative
+$50{\times}20$ instance. Per-instance median tables are given in the
+appendix.
+
+\begin{table}[ht]
+\centering
+\caption{PFSP campaign: pooled median indicator values (2{,}250 runs).
+Hypervolume is maximized; IGD\textsuperscript{+} and additive
+$\varepsilon$ are minimized. Bold marks the best value.}
+\label{tab:pfsp-summary}
+\begin{tabular}{lccc}
+\toprule
+Indicator & MOEA/D & NSGA-II & MOPSO \\
+\midrule
+Hypervolume $\uparrow$ & \textbf{0.685} & 0.667 & 0.160 \\
+IGD\textsuperscript{+} $\downarrow$ & \textbf{0.086} & 0.106 & 0.501 \\
+Additive $\varepsilon$ $\downarrow$ & 0.248 & \textbf{0.183} & 0.603 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Friedman test over per-instance means (25 instances; lower rank is
+better).}
+\label{tab:pfsp-friedman}
+\input{tables/pfsp_friedman}
+\end{table}
+
+Three findings stand out. First, \textbf{MOEA/D and NSGA-II are competitive
+and complementary}: MOEA/D achieves the better hypervolume (mean rank 1.28
+versus 1.72; Holm-adjusted $p = 0.0014$) and the better mean hypervolume on
+18 of 25 instances, whereas NSGA-II achieves the better additive
+$\varepsilon$ (mean rank 1.24 versus 1.76) on 19 of 25 instances. On
+IGD\textsuperscript{+} the two are statistically indistinguishable
+($p = 0.16$). The pattern is consistent with the algorithms' designs: the
+decomposition pressure of MOEA/D spreads solutions across the objective
+simplex and accumulates dominated volume, while NSGA-II's crowding-based
+elitism tightens worst-case proximity to the reference front.
+
+Second, \textbf{both evolutionary algorithms dominate MOPSO decisively}: its
+mean rank is 3.00 on every indicator, all Holm-adjusted post-hoc $p$-values
+against it are below $10^{-5}$, and the Vargha--Delaney effect size is
+maximal ($A_{12} = 1.0$) on every single instance. The swap-sequence
+velocity preserves too little building-block structure under three
+objectives, and the archive-guided social pull cannot compensate within the
+given budget.
+
+Third, the obtained fronts are \textbf{large and well spread}: the median
+final front contains 82--100 mutually non-dominated schedules per run, with
+wide extension along the energy axis, confirming that the tri-objective
+model offers decision makers a genuine makespan/tardiness/energy trade-off
+rather than a degenerate front.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\textwidth]{indicator_boxplots}
+\caption{Indicator distributions over all PFSP runs, pooled across the 25
+instances (normalized objective space).}
+\label{fig:boxplots}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.48\textwidth]{cd_hypervolume}\hfill
+\includegraphics[width=0.48\textwidth]{cd_igd_plus}
+\caption{Critical-difference diagrams of the Friedman mean ranks
+(hypervolume left, IGD\textsuperscript{+} right). Bars connect algorithms
+whose Holm-adjusted difference is not significant at $\alpha = 0.05$.}
+\label{fig:cd}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{pareto_ta051}
+\caption{Two-dimensional projections of the combined final Pareto-front
+approximations on \texttt{ta051} ($50{\times}20$), pooled over 30 runs per
+algorithm.}
+\label{fig:pareto}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{convergence}
+\caption{Hypervolume convergence (median over 30 seeds, measured against the
+final reference front) on one instance per size class. MOEA/D leads
+throughout; NSGA-II narrows the gap as the budget grows and nearly closes it
+on the largest instance, while MOPSO stagnates within the first few thousand
+evaluations. Both leaders are still improving when the budget is exhausted.}
+\label{fig:convergence}
+\end{figure}
+
+\FloatBarrier
+\subsection{Job shop}
+\label{sec:results-jsp}
+
+Tables~\ref{tab:jsp-summary} and~\ref{tab:jsp-friedman} summarize the
+job-shop campaign (1{,}800 runs); Figure~\ref{fig:jsp} shows the indicator
+distributions, critical-difference diagrams, and the combined final fronts
+on a representative $30{\times}20$ instance.
+
+\begin{table}[ht]
+\centering
+\caption{JSP campaign: pooled median indicator values (1{,}800 runs).}
+\label{tab:jsp-summary}
+\begin{tabular}{lccc}
+\toprule
+Indicator & MOEA/D & NSGA-II & MOPSO \\
+\midrule
+Hypervolume $\uparrow$ & \textbf{0.595} & 0.483 & 0.188 \\
+IGD\textsuperscript{+} $\downarrow$ & \textbf{0.135} & 0.159 & 0.456 \\
+Additive $\varepsilon$ $\downarrow$ & 0.324 & \textbf{0.285} & 0.576 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Friedman test over per-instance means (20 instances; lower rank is
+better).}
+\label{tab:jsp-friedman}
+\input{tables/jsp_friedman}
+\end{table}
+
+The flow-shop pattern recurs in sharpened form. MOEA/D attains the better
+mean hypervolume on \emph{every} instance (mean rank 1.00; Holm-adjusted
+$p < 10^{-3}$ against NSGA-II; mean $A_{12} = 0.09$, a large effect) and
+also leads on IGD\textsuperscript{+} (rank 1.25 versus 1.75, $p = 0.001$).
+NSGA-II again provides the better additive $\varepsilon$ (rank 1.20; better
+mean value on 16 of 20 instances), preserving the complementarity observed
+on the flow shop: decomposition accumulates dominated volume, Pareto-ranking
+elitism controls the worst-case distance to the reference front. MOPSO
+remains uniformly last (rank 3.00 on all indicators, $A_{12} = 1.0$ against
+both competitors on every instance). NSGA-II returns the largest final
+fronts (median 100 non-dominated schedules, against 68 for MOEA/D and 63
+for MOPSO), but as the indicator results show, front cardinality does not
+translate into coverage.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{jsp/indicator_boxplots}\\[4pt]
+\includegraphics[width=0.48\textwidth]{jsp/cd_hypervolume}\hfill
+\includegraphics[width=0.48\textwidth]{jsp/cd_igd_plus}\\[4pt]
+\includegraphics[width=\textwidth]{jsp/pareto_ta41}
+\caption{Job-shop campaign. Top: indicator distributions pooled over the 20
+instances. Middle: critical-difference diagrams (hypervolume left,
+IGD\textsuperscript{+} right). Bottom: two-dimensional projections of the
+combined final fronts on \texttt{ta41} ($30{\times}20$).}
+\label{fig:jsp}
+\end{figure}
+
+\section{Limitations}
+\label{sec:limitations}
+
+Three limitations qualify the results. First, the energy layer is a
+published model applied on top of the Taillard processing times, not
+measured consumption data; its parameters are configurable and all
+conclusions are conditional on the model of Eq.~\eqref{eq:tec}. Second,
+reference fronts are built from the union of the compared algorithms'
+outputs, the standard practice when true fronts are unknown, but one that
+can favor algorithms contributing more reference points~\cite{zitzler2003}.
+Third, all algorithms received fixed, literature-standard control parameters
+without per-problem tuning; a tuned MOPSO, or one hybridized with stronger
+local search, could narrow its gap.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We presented a fully reproducible, energy-aware tri-objective study of
+flow-shop and job-shop scheduling on the Taillard benchmarks, with three
+metaheuristics implemented from scratch around a shared, problem-tailored
+operator library with adaptive operator selection. On both problems, MOEA/D
+and NSGA-II emerge as complementary leaders---decomposition wins on
+dominated volume (on the job shop, on every single instance), Pareto-ranking
+elitism on worst-case proximity---while
+the discrete particle swarm optimizer is clearly outperformed. The complete
+platform (data with checksums, seeded generators, PostgreSQL-tracked runs,
+and the statistical pipeline) is available openly and is designed so that
+every number in this report can be regenerated with one command.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+
+\section{Per-instance results}
+
+\begin{table}[H]
+\centering
+\caption{Median (IQR) hypervolume per instance; bold marks the best
+algorithm.}
+\scriptsize
+\input{tables/pfsp_median_hypervolume}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Median (IQR) IGD\textsuperscript{+} per instance.}
+\scriptsize
+\input{tables/pfsp_median_igd_plus}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Median (IQR) additive $\varepsilon$ per instance.}
+\scriptsize
+\input{tables/pfsp_median_epsilon}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{JSP: median (IQR) hypervolume per instance.}
+\scriptsize
+\input{tables/jsp_median_hypervolume}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{JSP: median (IQR) IGD\textsuperscript{+} per instance.}
+\scriptsize
+\input{tables/jsp_median_igd_plus}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{JSP: median (IQR) additive $\varepsilon$ per instance.}
+\scriptsize
+\input{tables/jsp_median_epsilon}
+\end{table}
+
+\end{document}

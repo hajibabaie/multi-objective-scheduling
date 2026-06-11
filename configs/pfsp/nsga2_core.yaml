@@ -1,0 +1,22 @@
+# PFSP core campaign: 25 instances spanning 5 Taillard size classes,
+# with due dates (DD_Ta*), SDST-50 setups, and release dates (alpha=0.4).
+experiment: pfsp-core
+problem: pfsp
+algorithm: nsga2
+algorithm_params:
+  pop_size: 100
+instances:
+  family: taillard
+  names: [
+    ta001, ta002, ta003, ta004, ta005,        # 20 x 5
+    ta021, ta022, ta023, ta024, ta025,        # 20 x 20
+    ta041, ta042, ta043, ta044, ta045,        # 50 x 10
+    ta051, ta052, ta053, ta054, ta055,        # 50 x 20
+    ta081, ta082, ta083, ta084, ta085,        # 100 x 20
+  ]
+  due_dates: duedates
+  sdst_level: 50
+  release_alpha: 0.4
+budget:
+  fe_per_op: 200
+  max_fe_cap: 200000
